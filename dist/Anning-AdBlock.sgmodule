@@ -1,13 +1,13 @@
 #!name=Anning 去广告
-#!desc=每日自动构建。上游：广告拦截&净化合集 2026-11-25 21:36:48。已去除付费解锁与重复部分，加入例外放行。构建于 2026-11-26 10:18（北京时间）。
+#!desc=每日自动构建。上游：广告拦截&净化合集 2026-11-25 21:36:48。已去除付费解锁与重复部分，加入例外放行。构建于 2026-12-07 09:19（北京时间）。
 #!author=奶思 (fmz200)[https://github.com/fmz200/wool_scripts]; 构建 AnnLhl[https://github.com/AnnLhl/surge-modules-ann]
 #!homepage=https://github.com/AnnLhl/surge-modules-ann
 #!category=Anning
 #!system=ios
-#!date=2026-11-26 10:18:20
+#!date=2026-12-07 09:19:36
 
 # 本文件由 https://github.com/AnnLhl/surge-modules-ann 自动生成，请勿手动修改。
-# 上游：广告拦截&净化合集（奶思 (fmz200)，GPL-3.0）https://github.com/fmz200/wool_scripts，上游日期 2026-11-25 21:36:48，内容摘要 4e7bc49b3f9b
+# 上游：广告拦截&净化合集（奶思 (fmz200)，GPL-3.0）https://github.com/fmz200/wool_scripts，上游日期 2026-11-25 21:36:48，内容摘要 f32b4f8908b0
 # 本模块按 GPL-3.0 修改与分发；修改内容见仓库中的 config/ 与 dist/REPORT.md。
 
 [Rule]
@@ -57,7 +57,6 @@ DOMAIN-SUFFIX,log.aliyuncs.com,REJECT
 DOMAIN-SUFFIX,zlsdk.1rtb.net,REJECT
 DOMAIN-SUFFIX,cdntips.net,REJECT
 DOMAIN-SUFFIX,tfogc.com,REJECT
-AND,((NOT,((DOMAIN,volcengine-kdocs-cache.wpscdn.cn))),(NOT,((DOMAIN,vod-settings.volcvod.com))),(NOT,((DOMAIN,volcengine-kdocs-cache.wpscdn.cn))),(OR,((DOMAIN-KEYWORD,volc)))),REJECT
 DOMAIN-KEYWORD,umeng,REJECT
 DOMAIN-SUFFIX,1a-1791.com,REJECT
 DOMAIN-SUFFIX,rumble.com,REJECT
