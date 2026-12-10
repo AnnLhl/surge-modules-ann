@@ -1,13 +1,13 @@
 #!name=Anning 去广告
-#!desc=每日自动构建。上游：广告拦截&净化合集 2026-11-25 21:36:48。已去除付费解锁与重复部分，加入例外放行。构建于 2026-12-07 09:19（北京时间）。
+#!desc=每日自动构建。上游：广告拦截&净化合集 2026-11-25 21:36:48。已去除付费解锁与重复部分，加入例外放行。构建于 2026-12-10 16:23（北京时间）。
 #!author=奶思 (fmz200)[https://github.com/fmz200/wool_scripts]; 构建 AnnLhl[https://github.com/AnnLhl/surge-modules-ann]
 #!homepage=https://github.com/AnnLhl/surge-modules-ann
 #!category=Anning
 #!system=ios
-#!date=2026-12-07 09:19:36
+#!date=2026-12-10 16:23:25
 
 # 本文件由 https://github.com/AnnLhl/surge-modules-ann 自动生成，请勿手动修改。
-# 上游：广告拦截&净化合集（奶思 (fmz200)，GPL-3.0）https://github.com/fmz200/wool_scripts，上游日期 2026-11-25 21:36:48，内容摘要 f32b4f8908b0
+# 上游：广告拦截&净化合集（奶思 (fmz200)，GPL-3.0）https://github.com/fmz200/wool_scripts，上游日期 2026-11-25 21:36:48，内容摘要 3ada09eb969e
 # 本模块按 GPL-3.0 修改与分发；修改内容见仓库中的 config/ 与 dist/REPORT.md。
 
 [Rule]
@@ -5624,8 +5624,6 @@ http-response ^https?:\/\/app\.zhuanzhuan\.com\/zz\/v2\/zzinfoshow\/getchoicegoo
 # > 彩云天气
 # hostname = wrapper.cyapi.cn, api.caiyunapp.com, starplucker.cyapi.cn
 ^https?:\/\/api\.caiyunapp\.com\/v1\/activity data-type=text data="{}" status-code=200 header="Content-Type:application/json"
-
-^https?:\/\/wrapper\.cyapi\.cn\/v1\/activity\? data-type=file data="https://raw.githubusercontent.com/Keywos/rule/main/mocks/caiyun.json" status-code=200 header="Content-Type:application/json"
 
 # > 菜鸟裹裹
 # hostname = cn-acs.m.cainiao.com, amdc.m.taobao.com
