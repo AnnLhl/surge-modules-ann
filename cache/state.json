@@ -1,15 +1,16 @@
 {
- "built": "2026-12-10 16:23:25",
+ "built": "2026-12-13 16:00:28",
  "counts": {
-  "Body Rewrite": 85,
+  "Body Rewrite": 87,
   "Header Rewrite": 0,
-  "MITM": 897,
-  "Map Local": 798,
-  "Rule": 2811,
-  "Script": 190,
-  "URL Rewrite": 511
+  "MITM": 901,
+  "Map Local": 812,
+  "Rule": 2843,
+  "Script": 208,
+  "URL Rewrite": 513
  },
  "scripts": [
+  "https://github.com/fmz200/wool_scripts/raw/main/Scripts/weibo/weibo_vip.js",
   "https://github.com/fmz200/wool_scripts/raw/main/Scripts/xiaohongshu/xiaohongshu.js",
   "https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/youtube.request.js",
   "https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/youtube.response.js",
@@ -26,6 +27,7 @@
   "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/555Ad.js",
   "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/PupuSplashAds.js",
   "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/QuDa.js",
+  "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/X/X_ads.js",
   "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/adrive/adrive.js",
   "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/baidumap.js",
   "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/blued.js",
@@ -59,6 +61,8 @@
   "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/soul/soul_ads.js",
   "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/template/req_replace_body.js",
   "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/umetrip/umetrip_ads.js",
+  "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/weibo/weibo_ads.js",
+  "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/weibo/weibo_main.js",
   "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/xiaotucc.js",
   "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/youdao/dict-youdao-ad.js",
   "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/yx.js",
@@ -80,12 +84,14 @@
   "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/mdb.js",
   "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/qmai.js",
   "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/tuhu.js",
-  "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/usmile.js"
+  "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/usmile.js",
+  "https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_launch.js",
+  "https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_main.js"
  ],
  "upstreams": {
   "fmz200-blockAds": {
-   "date": "2026-11-25 21:36:48",
-   "digest": "3ada09eb969e"
+   "date": "2026-12-12 23:23:37",
+   "digest": "6394acd117a8"
   }
  }
 }

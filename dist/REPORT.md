@@ -1,17 +1,26 @@
 # 构建报告
 
-- 构建时间：2026-12-10 16:23:25（北京时间）
-- 上游：[广告拦截&净化合集](https://github.com/fmz200/wool_scripts)（奶思 (fmz200)，GPL-3.0），上游日期 2026-11-25 21:36:48，内容摘要 `3ada09eb969e`
+- 构建时间：2026-12-13 16:00:28（北京时间）
+- 上游：[广告拦截&净化合集](https://github.com/fmz200/wool_scripts)（奶思 (fmz200)，GPL-3.0），上游日期 2026-12-12 23:23:37，内容摘要 `6394acd117a8`
 
 | 段落 | 条目数 |
 |---|---|
-| Rule | 2811 |
+| Rule | 2843 |
 | Header Rewrite | 0 |
-| URL Rewrite | 511 |
-| Body Rewrite | 85 |
-| Map Local | 798 |
-| Script | 190 |
-| MITM | 897 |
+| URL Rewrite | 513 |
+| Body Rewrite | 87 |
+| Map Local | 812 |
+| Script | 208 |
+| MITM | 901 |
+
+## 脚本变化（与上次构建相比）
+
+- 新增：https://github.com/fmz200/wool_scripts/raw/main/Scripts/weibo/weibo_vip.js
+- 新增：https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/X/X_ads.js
+- 新增：https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/weibo/weibo_ads.js
+- 新增：https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/weibo/weibo_main.js
+- 新增：https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_launch.js
+- 新增：https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_main.js
 
 ## 被去除的条目
 
