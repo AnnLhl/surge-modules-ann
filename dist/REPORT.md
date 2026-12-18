@@ -1,7 +1,7 @@
 # 构建报告
 
-- 构建时间：2026-12-13 16:00:28（北京时间）
-- 上游：[广告拦截&净化合集](https://github.com/fmz200/wool_scripts)（奶思 (fmz200)，GPL-3.0），上游日期 2026-12-12 23:23:37，内容摘要 `6394acd117a8`
+- 构建时间：2026-12-19 06:54:50（北京时间）
+- 上游：[广告拦截&净化合集](https://github.com/fmz200/wool_scripts)（奶思 (fmz200)，GPL-3.0），上游日期 2026-12-18 17:47:31，内容摘要 `54b09b381b52`
 
 | 段落 | 条目数 |
 |---|---|
@@ -12,15 +12,6 @@
 | Map Local | 812 |
 | Script | 208 |
 | MITM | 901 |
-
-## 脚本变化（与上次构建相比）
-
-- 新增：https://github.com/fmz200/wool_scripts/raw/main/Scripts/weibo/weibo_vip.js
-- 新增：https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/X/X_ads.js
-- 新增：https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/weibo/weibo_ads.js
-- 新增：https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/weibo/weibo_main.js
-- 新增：https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_launch.js
-- 新增：https://raw.githubusercontent.com/zmqcherish/proxy-script/main/weibo_main.js
 
 ## 被去除的条目
 
