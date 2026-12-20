@@ -1,13 +1,13 @@
 #!name=Anning 去广告
-#!desc=每日自动构建。上游：广告拦截&净化合集 2026-12-18 17:47:31。已去除付费解锁与重复部分，加入例外放行。构建于 2026-12-19 06:54（北京时间）。
+#!desc=每日自动构建。上游：广告拦截&净化合集 2026-12-18 17:47:31。已去除付费解锁与重复部分，加入例外放行。构建于 2026-12-21 06:36（北京时间）。
 #!author=奶思 (fmz200)[https://github.com/fmz200/wool_scripts]; 构建 AnnLhl[https://github.com/AnnLhl/surge-modules-ann]
 #!homepage=https://github.com/AnnLhl/surge-modules-ann
 #!category=Anning
 #!system=ios
-#!date=2026-12-19 06:54:50
+#!date=2026-12-21 06:36:08
 
 # 本文件由 https://github.com/AnnLhl/surge-modules-ann 自动生成，请勿手动修改。
-# 上游：广告拦截&净化合集（奶思 (fmz200)，GPL-3.0）https://github.com/fmz200/wool_scripts，上游日期 2026-12-18 17:47:31，内容摘要 54b09b381b52
+# 上游：广告拦截&净化合集（奶思 (fmz200)，GPL-3.0）https://github.com/fmz200/wool_scripts，上游日期 2026-12-18 17:47:31，内容摘要 41e23bd3c410
 # 本模块按 GPL-3.0 修改与分发；修改内容见仓库中的 config/ 与 dist/REPORT.md。
 
 [Rule]
