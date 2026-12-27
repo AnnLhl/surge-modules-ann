@@ -1,7 +1,7 @@
 # 构建报告
 
-- 构建时间：2026-12-21 06:36:08（北京时间）
-- 上游：[广告拦截&净化合集](https://github.com/fmz200/wool_scripts)（奶思 (fmz200)，GPL-3.0），上游日期 2026-12-18 17:47:31，内容摘要 `41e23bd3c410`
+- 构建时间：2026-12-28 07:00:01（北京时间）
+- 上游：[广告拦截&净化合集](https://github.com/fmz200/wool_scripts)（奶思 (fmz200)，GPL-3.0），上游日期 2026-12-27 17:03:54，内容摘要 `9b1a5e195bad`
 
 | 段落 | 条目数 |
 |---|---|
@@ -11,7 +11,7 @@
 | Body Rewrite | 87 |
 | Map Local | 812 |
 | Script | 208 |
-| MITM | 901 |
+| MITM | 905 |
 
 ## 被去除的条目
 
@@ -178,11 +178,6 @@
 
 - `[MITM] lban.spdb.com.cn`
 - `[MITM] wap.spdb.com.cn`
-
-### 无效的主机名（2）
-
-- `[MITM] cupid.51job*.comhostname`
-- `[MITM] res1.hubcloud.com.cnhostname`
 
 ### 付费功能解锁，不收录（Spotify）（2）
 

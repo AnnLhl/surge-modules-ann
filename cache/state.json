@@ -1,9 +1,9 @@
 {
- "built": "2026-12-21 06:36:08",
+ "built": "2026-12-28 07:00:01",
  "counts": {
   "Body Rewrite": 87,
   "Header Rewrite": 0,
-  "MITM": 901,
+  "MITM": 905,
   "Map Local": 812,
   "Rule": 2843,
   "Script": 208,
@@ -90,8 +90,8 @@
  ],
  "upstreams": {
   "fmz200-blockAds": {
-   "date": "2026-12-18 17:47:31",
-   "digest": "41e23bd3c410"
+   "date": "2026-12-27 17:03:54",
+   "digest": "9b1a5e195bad"
   }
  }
 }
